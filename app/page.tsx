@@ -35,7 +35,7 @@ const page = () => {
 
 
   return (
-    <main className='flex min-h-screen flex-col items-center p-24'>
+    <main className='flex min-h-screen flex-col items-center p-14'>
       <h1 className='text-4xl font-bold  mb-10'>Calculator</h1>
       <div className='bg-white p-6 rounded-lg shadow-lg'>
         <input 
@@ -46,7 +46,7 @@ const page = () => {
         />
         <input 
           type='text'
-          className='w-full text-4xl font-bold mb-4 focus-outline'
+          className='w-full text-4xl font-bold mb-4 focus:outline'
           value={result}
           readOnly
         />
