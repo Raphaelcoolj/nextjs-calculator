@@ -20,6 +20,8 @@ const page = () => {
     } else if (value === 'C') {
       setExpression('')
       setResult('')
+    } else if (value === '⌫') {
+      setExpression((prevExpression) => prevExpression.slice(0, -1));
     } else {
       setExpression((prevExpression) => prevExpression + value);
     }
@@ -30,7 +32,7 @@ const page = () => {
     '4', '5', '6', '*',
     '1', '2', '3', '-',
     '0', '.', '=', '+',
-    'C'
+    'C', '⌫'
   ];
 
 
